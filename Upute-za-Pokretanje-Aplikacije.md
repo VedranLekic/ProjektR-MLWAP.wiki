@@ -27,3 +27,8 @@
 1. **Preko Gradle-a (terminal)**  
    ```bash
    ./gradlew bootRun
+
+### ▶ Osnovni HardBoot Način koji mi koristimo**
+> Importajte gradle projekt u vaš IDE (Eclipse, IntelliJ, VScode)
+> Pokrenite u datoteci com.projektER\ProjektErApplication.java aplikaciju ili samo stisnite gumb run
+> Aplikacija će biti dostupna na portu http://localhost:8080
